@@ -1,6 +1,8 @@
 # euro-office logo proposal
 
-A folded ribbon connects three panels in blue, green and gold. In the monochrome icon, transparent gaps mark the folds so the silhouette stays readable at small sizes.
+The folded ribbon uses blue for Documents, green for Spreadsheets and gold for Presentations. Blue and gold also echo the European flag. The lowercase **euro-office** wordmark complements Nextcloud’s visual style.
+
+In the monochrome icon, transparent gaps mark the folds so the silhouette stays readable at small sizes.
 
 ![Horizontal and stacked euro-office logos, icon variants and color palette](euro-office-brand-overview.png)
 
@@ -18,9 +20,14 @@ The white ribbon sits beside the Nextcloud logo in a local Nextcloud 32 preview 
 
 | Use | Artwork |
 | --- | --- |
-| Standard icons | [Color](app-icon.svg) · [Monochrome](icon-monochrome.svg) · [Two-tone gray](icon-two-tone-gray.svg) |
-| Desktop launcher | [Color with tighter margins](app-icon-desktop.svg) |
+| Icons | [Color](app-icon.svg) · [Monochrome](icon-monochrome.svg) · [Two-tone gray](icon-two-tone-gray.svg) |
 | Horizontal logo | [Light background](logo-light.svg) · [Dark background](logo-dark.svg) |
 | Stacked logo | [Wordmark](logo-stacked.svg) · [With OFFICE SUITE](logo-stacked-subtitle.svg) |
 
-The three standard icons have 8% padding on each side. The desktop version uses 3.1% to match neighboring launcher icons. All four wordmarks use the same Inter Bold outlines. No font installation is required.
+All three icons use the same square canvas with 3.1% padding on the left and right. All four wordmarks use the same Inter Bold outlines. No font installation is required.
+
+## License
+
+I created the original logo artwork and dedicate it to the public domain under [CC0 1.0 Universal](LICENSE). Anyone may use, modify and redistribute the artwork without attribution, including in desktop builds and Linux distributions.
+
+This dedication excludes third-party logos and interface elements shown in the screenshots. Trademark rights remain unaffected.
