@@ -24,7 +24,7 @@ The white ribbon sits beside the Nextcloud logo in a local Nextcloud 32 preview 
 | Horizontal logo | [Light background](logo-light.svg) · [Dark background](logo-dark.svg) |
 | Stacked logo | [Wordmark](logo-stacked.svg) · [With OFFICE SUITE](logo-stacked-subtitle.svg) |
 
-All three icons use the same square canvas with 3.1% padding on the left and right. All four wordmarks use the same Inter Bold outlines. No font installation is required.
+All three icons use the same square canvas with 3.1% padding on the left and right. All four wordmarks use the same Inter Bold outlines. Crafted in Inkscape as Plain SVGs; no font installation is required.
 
 ## License
 
