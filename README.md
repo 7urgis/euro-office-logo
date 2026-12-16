@@ -1,4 +1,4 @@
-# euro-office logo proposal
+# euro-office - Logo & Identity
 
 A folded ribbon connects three panels: blue for Documents, green for Spreadsheets, and gold for Presentations, with blue and gold also echoing the European flag. All four wordmarks are set in lowercase `euro-office` using outlined Inter Bold paths, giving the type a softer, more approachable rhythm.
 
