@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="euro-office" version="1.1">
+  <title>euro-office</title>
+  <defs>
+    <clipPath id="eo-gray-trim">
+      <use xlink:href="#eo-gray-outline" />
+    </clipPath>
+  </defs>
+  <g transform="translate(512 512) scale(1.3192638037)">
+    <g>
+      <g fill="#90959B">
+        <path id="eo-gray-outline" d="M-326 -44.8 A31 31 0 0 1 -306.513 -73.583 L-163.513 -130.783 A31 31 0 0 1 -126 -118.883 L-60 -17.242 V206 L-72 213.883 -172 59.882 V252 A31 31 0 0 1 -203 283 H-295 A31 31 0 0 1 -326 252 Z" />
+      </g>
+      <g fill="#414449">
+        <g id="eo-gray-face" clip-path="url(#eo-gray-trim)">
+          <path d="M-340 -150 L-140 -150 L-163.513 -130.783 Q-172 -127.388 -172 -102 V300 H-340 Z" />
+        </g>
+      </g>
+    </g>
+    <g transform="rotate(180)">
+      <use xlink:href="#eo-gray-outline" fill="#90959B" />
+      <use xlink:href="#eo-gray-face" fill="#414449" />
+    </g>
+    <rect x="-77" y="-228" width="154" height="456" rx="31" fill="#414449" />
+  </g>
+</svg>

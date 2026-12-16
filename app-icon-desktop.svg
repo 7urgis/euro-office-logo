@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="euro-office" version="1.1">
+  <title>euro-office</title>
+  <defs>
+    <linearGradient id="desktop-icon-blue" gradientUnits="userSpaceOnUse" x1="-172" y1="-126" x2="-326" y2="283">
+      <stop stop-color="#1595d7" />
+      <stop offset="1" stop-color="#1f43a3" />
+    </linearGradient>
+    <linearGradient id="desktop-icon-gold" gradientUnits="userSpaceOnUse" x1="-172" y1="-126" x2="-326" y2="283">
+      <stop stop-color="#f2923e" />
+      <stop offset="1" stop-color="#ffcd55" />
+    </linearGradient>
+    <linearGradient id="desktop-icon-green" gradientUnits="userSpaceOnUse" x1="77" y1="-228" x2="-77" y2="228">
+      <stop stop-color="#32c58b" offset="0.49058571" />
+      <stop offset="1" stop-color="#15998c" />
+    </linearGradient>
+    <linearGradient id="desktop-icon-blue-fold" gradientUnits="userSpaceOnUse" x1="-182" y1="-40" x2="-54" y2="186">
+      <stop stop-color="#193891" />
+      <stop offset=".38" stop-color="#1c57b0" />
+      <stop offset="1" stop-color="#1888cc" />
+    </linearGradient>
+    <linearGradient id="desktop-icon-orange-fold" gradientUnits="userSpaceOnUse" x1="-182" y1="-40" x2="-54" y2="186">
+      <stop stop-color="#d56035" />
+      <stop offset=".38" stop-color="#e8853b" />
+      <stop offset="1" stop-color="#f6af49" />
+    </linearGradient>
+    <clipPath id="desktop-icon-trim">
+      <use xlink:href="#desktop-icon-outline" />
+    </clipPath>
+  </defs>
+  <g transform="translate(512 512) scale(1.4723926380)">
+    <g>
+      <g fill="url(#desktop-icon-blue-fold)">
+        <path id="desktop-icon-outline" d="M-326 -44.8 A31 31 0 0 1 -306.513 -73.583 L-163.513 -130.783 A31 31 0 0 1 -126 -118.883 L-60 -17.242 V206 L-72 213.883 -172 59.882 V252 A31 31 0 0 1 -203 283 H-295 A31 31 0 0 1 -326 252 Z" />
+      </g>
+      <g fill="url(#desktop-icon-blue)">
+        <g id="desktop-icon-face" clip-path="url(#desktop-icon-trim)">
+          <path d="M-340 -150 L-140 -150 L-163.513 -130.783 Q-172 -127.388 -172 -102 V300 H-340 Z" />
+        </g>
+      </g>
+    </g>
+    <g transform="rotate(180)">
+      <use xlink:href="#desktop-icon-outline" fill="url(#desktop-icon-orange-fold)" />
+      <use xlink:href="#desktop-icon-face" fill="url(#desktop-icon-gold)" />
+    </g>
+    <rect x="-77" y="-228" width="154" height="456" rx="31" fill="url(#desktop-icon-green)" />
+  </g>
+</svg>
