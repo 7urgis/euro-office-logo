@@ -1,6 +1,6 @@
 # euro-office logo proposal
 
-The folded ribbon uses blue for Documents, green for Spreadsheets and gold for Presentations. Blue and gold also echo the European flag. The lowercase **euro-office** wordmark complements Nextcloud’s visual style.
+A folded ribbon connects three panels: blue for Documents, green for Spreadsheets, and gold for Presentations, with blue and gold also echoing the European flag. All four wordmarks are set in lowercase `euro-office` using outlined Inter Bold paths, giving the type a softer, more approachable rhythm.
 
 In the monochrome icon, transparent gaps mark the folds so the silhouette stays readable at small sizes.
 
@@ -28,6 +28,4 @@ All three icons use the same square canvas with 3.1% padding on the left and rig
 
 ## License
 
-I created the original logo artwork and dedicate it to the public domain under [CC0 1.0 Universal](LICENSE). Anyone may use, modify and redistribute the artwork without attribution, including in desktop builds and Linux distributions.
-
-This dedication excludes third-party logos and interface elements shown in the screenshots. Trademark rights remain unaffected.
+I created the original logo artwork and dedicate it to the public domain under [CC0 1.0 Universal](LICENSE). Anyone may use, modify and redistribute the artwork without attribution.
