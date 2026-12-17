@@ -30,4 +30,4 @@ Crafted in Inkscape
 
 ## License
 
-I created the original logo artwork and dedicate it to the public domain under [CC0 1.0 Universal](LICENSE)
+I created the original logo artwork and dedicate it to the public domain under [CC0 1.0 Universal](LICENSE). Anyone may use, modify and redistribute the artwork without attribution.
