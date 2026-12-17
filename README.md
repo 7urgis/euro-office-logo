@@ -12,7 +12,7 @@ The two-tone ribbon appears beside the lowercase wordmark in this local build of
 
 ![The euro-office home tab beside an open spreadsheet](euro-office-desktop-preview.png)
 
-The white ribbon sits beside the Nextcloud logo in a local Nextcloud 32 preview app. The screenshot shows the 20px navigation icon in high contrast mode.
+The white ribbon sits beside the Nextcloud logo in a local Nextcloud 32 preview app. The preview shows the 20px navigation icon in high contrast mode.
 
 ![White euro-office ribbon in the Nextcloud navigation bar](euro-office-nextcloud-preview.png)
 
@@ -24,9 +24,9 @@ The white ribbon sits beside the Nextcloud logo in a local Nextcloud 32 preview 
 | Horizontal logo | [Light background](logo-light.svg) · [Dark background](logo-dark.svg) |
 | Stacked logo | [Wordmark](logo-stacked.svg) · [With OFFICE SUITE](logo-stacked-subtitle.svg) |
 
-All three icons use the same square canvas with 3.1% padding on the left and right. All four wordmarks use the same Inter Bold outlines no font installation is required.
+All three icons use the same square canvas with 3.1% padding on the left and right. The four logos above use Inter Bold outlines and require no font installation.
 
-Crafted in Inkscape
+Install [Inter Bold](src/fonts/Inter-Bold.ttf) to edit the text in the [Inkscape source](src/logo.svg).
 
 ## License
 
