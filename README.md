@@ -6,15 +6,15 @@ A folded ribbon connects three panels: blue for Documents, green for Spreadsheet
 
 ## In use
 
-The [monochrome icon](icon-monochrome.svg) uses two tapered cuts to show where the ribbon folds. The silhouette stays connected down to 16 px.
+The [monochrome icon](icon-monochrome.svg) uses two tapered cuts to show where the ribbon folds.
 
 ![Dark and reversed ribbons at 64, 32, 24, 20 and 16 pixels](euro-office-monochrome-sizes.png)
 
-The two-tone ribbon appears beside the lowercase wordmark in this local build of the spreadsheet editor.
+The two-tone ribbon used in local build of the desktop app.
 
 ![The euro-office home tab beside an open spreadsheet](euro-office-desktop-preview.png)
 
-The white ribbon sits beside the Nextcloud logo in a local Nextcloud 32 preview app. The preview shows the 20px navigation icon in high contrast mode.
+Nextcloud 32 preview. 20px navigation icon in high contrast mode.
 
 ![White euro-office ribbon in the Nextcloud navigation bar](euro-office-nextcloud-preview.png)
 
@@ -28,7 +28,7 @@ The white ribbon sits beside the Nextcloud logo in a local Nextcloud 32 preview 
 
 All three icons use the same square canvas with 3.1% padding on the left and right. The four logos above use Inter Bold outlines and require no font installation.
 
-Install [Inter Bold](src/fonts/Inter-Bold.ttf) to edit the text in the [Inkscape source](src/logo.svg).
+Install [Inter Bold](src/fonts/Inter-Bold.ttf) to edit the text in the Inkscape [source](src/logo.svg).
 
 ## License
 
