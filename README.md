@@ -2,11 +2,13 @@
 
 A folded ribbon connects three panels: blue for Documents, green for Spreadsheets, and gold for Presentations, with blue and gold also echoing the European flag. All four wordmarks are set in lowercase `euro-office` using outlined Inter Bold paths, giving the type a softer, more approachable rhythm.
 
-In the monochrome icon, transparent gaps mark the folds so the silhouette stays readable at small sizes.
-
 ![Horizontal and stacked euro-office logos, icon variants and color palette](euro-office-brand-overview.png)
 
 ## In use
+
+The [monochrome icon](icon-monochrome.svg) uses two tapered cuts to show where the ribbon folds. The silhouette stays connected down to 16 px.
+
+![Dark and reversed ribbons at 64, 32, 24, 20 and 16 pixels](euro-office-monochrome-sizes.png)
 
 The two-tone ribbon appears beside the lowercase wordmark in this local build of the spreadsheet editor.
 
